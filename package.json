@@ -1,0 +1,29 @@
+{
+  "name": "graph-canvas-library",
+  "version": "0.0.0",
+  "main": "dist/index.cjs",
+  "module": "dist/index.esm.js",
+  "type": "module",
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w",
+    "test": "vitest",
+    "test:watch": "vitest --watch",
+    "test:run": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vishalpalaniappan/graph-canvas-library.git"
+  },
+  "author": "Vishal Palaniappan",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/vishalpalaniappan/graph-canvas-library/issues"
+  },
+  "homepage": "https://github.com/vishalpalaniappan/graph-canvas-library",
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "rollup": "^4.57.1",
+    "vitest": "^4.0.18"
+  }
+}
